@@ -87,7 +87,7 @@ const madhav = {
 
 ## 🚀 Featured Projects
 
-### 🤖 AI Interview Hub
+### 🤖 Mock Interview Hub
 
 An AI-powered mock interview platform featuring AI interviews, resume analysis and downloadable interview reports.
 
