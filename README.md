@@ -7,15 +7,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;Building+AI-Powered+Applications;Problem+Solver+%7C+DSA+Enthusiast;Turning+Ideas+Into+Reality"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=madhav-kohli&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
 
 </div>
 
 ---
-
-<!-- ==================== ABOUT ME ==================== -->
 
 ## 👨‍💻 About Me
 
@@ -46,14 +44,12 @@ const madhav = {
 ```
 
 - 🔭 Building full-stack and AI-powered applications.
-- 🌱 Exploring AI/ML, backend engineering and modern development tools.
+- 🌱 Exploring AI/ML and backend engineering.
 - 💡 Interested in solving real-world problems through technology.
 - 🧠 Practicing Data Structures and Algorithms in C++.
 - 🚀 Always learning, building and improving.
 
 ---
-
-<!-- ==================== TECH STACK ==================== -->
 
 ## 💻 Tech Stack & Tools
 
@@ -89,50 +85,49 @@ const madhav = {
 
 ---
 
-<!-- ==================== FEATURED PROJECTS ==================== -->
 ## 🚀 Featured Projects
 
 ### 🤖 AI Interview Hub
-An AI-powered mock interview platform with resume analysis and interview reports.
 
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/madhav-kohli/mock-interview-hub)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=vercel)](https://mock-interview-hub-client.onrender.com/)
+An AI-powered mock interview platform featuring AI interviews, resume analysis and downloadable interview reports.
 
----
+🔗 [GitHub Repository](https://github.com/madhav-kohli/mock-interview-hub)
+
+🌐 [Live Demo](https://mock-interview-hub-client.onrender.com/)
 
 ### 🍽️ ReserveBridge
-A restaurant management system featuring reservations, table management, POS, KOT and billing.
 
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/madhav-kohli/reserve-bridge)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=render)](https://reserve-bridge.onrender.com/)
+A restaurant management system featuring table management, reservations, POS, KOT and billing.
 
----
+🔗 [GitHub Repository](https://github.com/madhav-kohli/reserve-bridge)
+
+🌐 [Live Demo](https://reserve-bridge.onrender.com/)
 
 ### 🇮🇳 Bharat HeritageX
-A platform showcasing India's culture, heritage and traditions.
 
-[![GitHub](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/madhav-kohli/Bharat-HeritageX)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=vercel)](https://bharat-heritage-x.vercel.app/)
+A platform celebrating India's culture, heritage and traditions.
 
-<!-- ==================== GITHUB ANALYTICS ==================== -->
+🔗 [GitHub Repository](https://github.com/madhav-kohli/Bharat-HeritageX)
+
+🌐 [Live Demo](https://bharat-heritage-x.vercel.app/)
+
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=madhav-kohli&show_icons=true&theme=tokyonight&hide_border=true"/>
 
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhav-kohli&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=madhav-kohli&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=madhav-kohli&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
-
----
-
-<!-- ==================== CONTRIBUTION GRAPH ==================== -->
 
 ## 📈 Contribution Activity
 
@@ -143,26 +138,6 @@ A platform showcasing India's culture, heritage and traditions.
 </div>
 
 ---
-
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
-
-## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/madhav-kohli/mock-interview-hub">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=madhav-kohli&repo=mock-interview-hub&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/madhav-kohli/reserve-bridge">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=madhav-kohli&repo=reserve-bridge&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/madhav-kohli/Bharat-HeritageX">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=madhav-kohli&repo=Bharat-HeritageX&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
----
-
-<!-- ==================== CONNECT ==================== -->
 
 ## 🌐 Let's Connect
 
@@ -184,21 +159,19 @@ A platform showcasing India's culture, heritage and traditions.
 
 ---
 
-<!-- ==================== DEVELOPER QUOTE ==================== -->
-
 ## 💭 Favorite Quote
 
 <div align="center">
 
 <h2>
-"He who has a why to live can bear almost any how. The individual has always had to struggle to keep from being overwhelmed by the tribe. To be your own person is a rare and difficult achievement."
+"He who has a why to live can bear almost any how."
 </h2>
 
 <h3>— Friedrich Nietzsche</h3>
 
 </div>
 
-<!-- ==================== FOOTER ==================== -->
+---
 
 <div align="center">
 
