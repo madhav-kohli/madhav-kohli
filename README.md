@@ -186,15 +186,17 @@ A platform showcasing India's culture, heritage and traditions.
 
 <!-- ==================== DEVELOPER QUOTE ==================== -->
 
-## 💭 Developer Quote
+## 💭 Favorite Quote
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+<h2>
+"He who has a why to live can bear almost any how. The individual has always had to struggle to keep from being overwhelmed by the tribe. To be your own person is a rare and difficult achievement."
+</h2>
+
+<h3>— Friedrich Nietzsche</h3>
 
 </div>
-
----
 
 <!-- ==================== FOOTER ==================== -->
 
