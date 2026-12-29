@@ -120,13 +120,13 @@ A platform showcasing India's culture, heritage and traditions.
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=madhav-kohli&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=madhav-kohli&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhav-kohli&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhav-kohli&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=madhav-kohli&theme=tokyonight&hide_border=true" width="75%"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=madhav-kohli&theme=tokyonight&hide_border=true" />
 
 </div>
 
