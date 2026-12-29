@@ -29,7 +29,7 @@ const madhav = {
         "Data Structures & Algorithms"
     ],
     currentlyWorkingOn: [
-        "AI Interview Hub",
+        "Mock Interview Hub",
         "ReserveBridge",
         "Bharat HeritageX"
     ],
