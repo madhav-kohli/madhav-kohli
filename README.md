@@ -147,16 +147,6 @@ A web application celebrating Indian heritage, culture, traditions and historica
 
 ---
 
-<!-- ==================== GITHUB TROPHIES ==================== -->
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=madhav-kohli&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" width="100%"/>
-
-</div>
-
 ---
 
 <!-- ==================== CONTRIBUTION GRAPH ==================== -->
@@ -173,13 +163,19 @@ A web application celebrating Indian heritage, culture, traditions and historica
 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
-## 🐍 Watch My Contributions Get Eaten!
+## 🚀 Featured Projects
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/madhav-kohli/madhav-kohli/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
+<p align="center">
+  <a href="https://github.com/madhav-kohli/mock-interview-hub">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=madhav-kohli&repo=mock-interview-hub&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/madhav-kohli/reserve-bridge">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=madhav-kohli&repo=reserve-bridge&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/madhav-kohli/Bharat-HeritageX">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=madhav-kohli&repo=Bharat-HeritageX&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
 
 ---
 
