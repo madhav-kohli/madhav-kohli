@@ -90,44 +90,29 @@ const madhav = {
 ---
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
-
 ## 🚀 Featured Projects
 
 ### 🤖 AI Interview Hub
+An AI-powered mock interview platform with resume analysis and interview reports.
 
-An AI-powered mock interview platform designed to help candidates practice interviews, analyze resumes and receive AI-generated feedback.
-
-**Tech:** MERN Stack | AI API Integration | Authentication
-
-🔗 [Live Demo](https://mock-interview-hub-client.onrender.com/)
-
-🔗 [GitHub Repository](https://github.com/madhav-kohli/mock-interview-hub)
+[![GitHub](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/madhav-kohli/mock-interview-hub)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=vercel)](https://mock-interview-hub-client.onrender.com/)
 
 ---
 
 ### 🍽️ ReserveBridge
+A restaurant management system featuring reservations, table management, POS, KOT and billing.
 
-A full-stack restaurant management system featuring table reservations, POS, KOT, billing, QR-based bookings, menu and inventory management.
-
-**Tech:** React | Node.js | Express | MongoDB
-
-🔗 [Live Demo](https://reserve-bridge.onrender.com/)
-
-🔗 [GitHub Repository](https://github.com/madhav-kohli/reserve-bridge)
+[![GitHub](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/madhav-kohli/reserve-bridge)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=render)](https://reserve-bridge.onrender.com/)
 
 ---
 
 ### 🇮🇳 Bharat HeritageX
+A platform showcasing India's culture, heritage and traditions.
 
-A web application celebrating Indian heritage, culture, traditions and historical attractions through an interactive digital experience.
-
-**Tech:** React | JavaScript | Web Development
-
-🔗 [Live Demo](https://bharat-heritage-x.vercel.app/)
-
-🔗 [GitHub Repository](https://github.com/madhav-kohli/Bharat-HeritageX)
-
----
+[![GitHub](https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/madhav-kohli/Bharat-HeritageX)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=for-the-badge&logo=vercel)](https://bharat-heritage-x.vercel.app/)
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
